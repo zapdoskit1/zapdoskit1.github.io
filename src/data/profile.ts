@@ -1,0 +1,79 @@
+export interface SocialLink {
+  label: string;
+  href: string;
+  icon: 'github' | 'linkedin';
+}
+
+export interface ExperienceItem {
+  company: string;
+  location: string;
+  role: string;
+  period: string;
+  description: string;
+}
+
+export interface EducationItem {
+  institution: string;
+  degree: string;
+  honours: string;
+}
+
+export const PROFILE = {
+  name: 'Vincent Tang',
+  handle: '@zapdoskit1',
+  bio: 'Hong Kong-based software engineer living primarily in Java, building reliable backend systems.',
+  location: 'Hong Kong',
+} as const;
+
+export const SOCIAL_LINKS: readonly SocialLink[] = [
+  {
+    label: 'GitHub',
+    href: 'https://github.com/zapdoskit1',
+    icon: 'github',
+  },
+  {
+    label: 'LinkedIn',
+    href: 'https://www.linkedin.com/in/vincenttanghk/',
+    icon: 'linkedin',
+  },
+];
+
+export const CORE_TECH_STACK: readonly string[] = [
+  'Java',
+  'Spring',
+  'Relational Database',
+];
+
+export const SITE_TECH_STACK: readonly string[] = [
+  'React',
+  'TypeScript',
+  'Vite',
+  'Tailwind CSS',
+];
+
+export const EXPERIENCES: readonly ExperienceItem[] = [
+  {
+    company: 'Octopus',
+    location: 'Hong Kong',
+    role: 'Senior System Engineer',
+    period: 'Jan 2023 – Present',
+    description:
+      'Working within an international team on core systems supporting card-based and account-based transport systems for Auckland and the Netherlands.',
+  },
+  {
+    company: 'HKTVmall',
+    location: 'Hong Kong',
+    role: 'Programmer',
+    period: 'Dec 2018 – Jun 2022',
+    description:
+      "Contributed to internal systems for one of Hong Kong's major online shopping platforms.",
+  },
+];
+
+export const EDUCATION: readonly EducationItem[] = [
+  {
+    institution: 'Hong Kong Metropolitan University (HKMU, formerly HKOU)',
+    degree: 'Bachelor of Computing in Internet Technology',
+    honours: 'First Class Honours',
+  },
+];
