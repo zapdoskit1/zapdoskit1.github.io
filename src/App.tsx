@@ -2,7 +2,7 @@ import { EducationSection } from './components/EducationSection';
 import { ExperienceSection } from './components/ExperienceSection';
 import { ProfileHeader } from './components/ProfileHeader';
 import { TechStackSection } from './components/TechStackSection';
-import { PROFILE } from './data/profile';
+import { PROFILE, SITE_CREDIT } from './data/profile';
 
 export function App() {
   return (
@@ -25,6 +25,7 @@ export function App() {
           <p>
             {PROFILE.name} ({PROFILE.handle}) &middot; {PROFILE.location}
           </p>
+          <p className="mt-1.5 text-slate-400">{SITE_CREDIT}</p>
         </footer>
       </div>
     </div>
