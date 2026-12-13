@@ -44,12 +44,8 @@ export const CORE_TECH_STACK: readonly string[] = [
   'Relational Database',
 ];
 
-export const SITE_TECH_STACK: readonly string[] = [
-  'React',
-  'TypeScript',
-  'Vite',
-  'Tailwind CSS',
-];
+export const SITE_CREDIT =
+  'Built this site with Antigravity & Gemini 4 Hydrogen';
 
 export const EXPERIENCES: readonly ExperienceItem[] = [
   {
