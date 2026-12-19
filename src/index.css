@@ -2,7 +2,7 @@
 
 @keyframes parrot-parade {
   0% {
-    left: -140px;
+    left: -240px;
   }
   100% {
     left: calc(100% + 20px);
