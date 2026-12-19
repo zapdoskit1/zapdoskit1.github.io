@@ -224,7 +224,7 @@ export function PartyParrotBanner() {
   return (
     <div
       aria-hidden="true"
-      className="relative h-44 w-full overflow-hidden bg-slate-950 select-none sm:h-52"
+      className="relative flex h-48 w-full flex-col overflow-hidden bg-slate-950 select-none sm:h-56"
     >
       <div
         className="pointer-events-none absolute inset-0 opacity-25"
@@ -235,29 +235,31 @@ export function PartyParrotBanner() {
         }}
       />
 
-      <div className="pointer-events-none absolute top-2.5 left-4 font-mono text-[10px] tracking-wider text-slate-500 sm:left-6 sm:text-xs">
+      <div className="relative z-10 px-4 pt-2.5 pb-1 font-mono text-[10px] tracking-wider text-slate-500 sm:px-6 sm:text-xs">
         <span className="text-emerald-400">~/zapdoskit1</span>{' '}
         <span className="text-slate-600">$</span> curl parrot.live
       </div>
 
-      {PARROTS.map((parrot) => {
-        const frame =
-          PARROT_FRAMES[(tick + parrot.frameOffset) % PARROT_FRAMES.length];
-        const colorClass =
-          RAINBOW_CLASSES[(tick + parrot.colorOffset) % RAINBOW_CLASSES.length];
+      <div className="relative flex-1 overflow-hidden">
+        {PARROTS.map((parrot) => {
+          const frame =
+            PARROT_FRAMES[(tick + parrot.frameOffset) % PARROT_FRAMES.length];
+          const colorClass =
+            RAINBOW_CLASSES[(tick + parrot.colorOffset) % RAINBOW_CLASSES.length];
 
-        return (
-          <pre
-            key={parrot.id}
-            style={{ animationDelay: parrot.delay }}
-            className={`animate-parrot-parade absolute top-9 font-mono text-[6px] leading-[7px] font-bold sm:top-10 sm:text-[7.5px] sm:leading-[8.5px] ${colorClass}`}
-          >
-            {frame}
-          </pre>
-        );
-      })}
+          return (
+            <pre
+              key={parrot.id}
+              style={{ animationDelay: parrot.delay }}
+              className={`animate-parrot-parade absolute top-2 font-mono text-[6px] leading-[7px] font-bold sm:text-[7.5px] sm:leading-[8.5px] ${colorClass}`}
+            >
+              {frame}
+            </pre>
+          );
+        })}
+      </div>
 
-      <div className="pointer-events-none absolute inset-x-0 bottom-0 h-12 bg-gradient-to-t from-slate-900/90 to-transparent" />
+      <div className="pointer-events-none absolute inset-x-0 bottom-0 h-10 bg-gradient-to-t from-slate-900/90 to-transparent" />
     </div>
   );
 }
