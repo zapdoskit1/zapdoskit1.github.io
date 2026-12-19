@@ -1,7 +1,7 @@
 export interface SocialLink {
   label: string;
   href: string;
-  icon: 'github' | 'linkedin';
+  icon: 'github' | 'linkedin' | 'discord';
 }
 
 export interface ExperienceItem {
@@ -35,6 +35,11 @@ export const SOCIAL_LINKS: readonly SocialLink[] = [
     label: 'LinkedIn',
     href: 'https://www.linkedin.com/in/vincenttanghk/',
     icon: 'linkedin',
+  },
+  {
+    label: 'Discord',
+    href: 'https://discord.com/users/gl_ass',
+    icon: 'discord',
   },
 ];
 
