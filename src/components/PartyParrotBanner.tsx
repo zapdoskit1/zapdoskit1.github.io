@@ -224,7 +224,7 @@ export function PartyParrotBanner() {
   return (
     <div
       aria-hidden="true"
-      className="relative h-40 w-full overflow-hidden bg-slate-950 select-none sm:h-48"
+      className="relative h-44 w-full overflow-hidden bg-slate-950 select-none sm:h-52"
     >
       <div
         className="pointer-events-none absolute inset-0 opacity-25"
@@ -250,7 +250,7 @@ export function PartyParrotBanner() {
           <pre
             key={parrot.id}
             style={{ animationDelay: parrot.delay }}
-            className={`animate-parrot-parade absolute top-6 font-mono text-[6px] leading-[7px] font-bold sm:top-7 sm:text-[7.5px] sm:leading-[8.5px] ${colorClass}`}
+            className={`animate-parrot-parade absolute top-9 font-mono text-[6px] leading-[7px] font-bold sm:top-10 sm:text-[7.5px] sm:leading-[8.5px] ${colorClass}`}
           >
             {frame}
           </pre>
