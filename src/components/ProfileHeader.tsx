@@ -102,6 +102,10 @@ export function ProfileHeader() {
           <p className="max-w-2xl text-base leading-relaxed text-slate-300">
             {PROFILE.bio}
           </p>
+
+          <p className="text-xs font-medium text-slate-400 sm:text-sm">
+            {PROFILE.location} &middot; {PROFILE.languages}
+          </p>
         </div>
       </div>
     </header>

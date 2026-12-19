@@ -23,6 +23,7 @@ export const PROFILE = {
   handle: '@zapdoskit1',
   bio: 'Hong Kong-based software engineer living primarily in Java, building reliable backend systems.',
   location: 'Hong Kong',
+  languages: 'Cantonese (Native), English & Mandarin (Conversational)',
 } as const;
 
 export const SOCIAL_LINKS: readonly SocialLink[] = [
