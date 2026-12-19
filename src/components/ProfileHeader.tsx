@@ -1,6 +1,6 @@
 import avatarImg from '../assets/avatar_circle_192x192.jpg';
-import bannerImg from '../assets/banner_2048x512.jpg';
 import { PROFILE, SOCIAL_LINKS, type SocialLink } from '../data/profile';
+import { PartyParrotBanner } from './PartyParrotBanner';
 
 function SocialIcon({ icon }: { icon: SocialLink['icon'] }) {
   if (icon === 'github') {
@@ -51,17 +51,7 @@ function SocialIcon({ icon }: { icon: SocialLink['icon'] }) {
 export function ProfileHeader() {
   return (
     <header className="overflow-hidden rounded-2xl border border-slate-800/90 bg-slate-900/70 shadow-xl shadow-slate-950/50 backdrop-blur-sm">
-      <div className="relative aspect-[4/1] min-h-[120px] w-full bg-slate-800">
-        <img
-          src={bannerImg}
-          alt="Profile banner for Vincent Tang"
-          className="h-full w-full object-cover"
-        />
-        <div
-          aria-hidden="true"
-          className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-slate-950/20 to-transparent"
-        />
-      </div>
+      <PartyParrotBanner />
 
       <div className="relative px-5 pb-6 sm:px-8 sm:pb-8">
         <div className="-mt-12 mb-4 flex flex-col gap-4 sm:-mt-16 sm:flex-row sm:items-end sm:justify-between">
