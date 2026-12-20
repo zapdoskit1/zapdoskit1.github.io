@@ -1,7 +1,14 @@
 export interface SocialLink {
   label: string;
   href: string;
-  icon: 'github' | 'linkedin' | 'discord' | 'kofi';
+  icon: 'github' | 'linkedin' | 'discord';
+}
+
+export interface SupportLink {
+  label: string;
+  description: string;
+  href: string;
+  icon: 'github-sponsors' | 'kofi';
 }
 
 export interface ExperienceItem {
@@ -42,8 +49,18 @@ export const SOCIAL_LINKS: readonly SocialLink[] = [
     href: 'https://discord.com/users/gl_ass',
     icon: 'discord',
   },
+];
+
+export const SUPPORT_LINKS: readonly SupportLink[] = [
   {
-    label: 'Support on Ko-fi',
+    label: 'GitHub Sponsors',
+    description: 'One-time or monthly · GitHub',
+    href: 'https://github.com/sponsors/zapdoskit1',
+    icon: 'github-sponsors',
+  },
+  {
+    label: 'Ko-fi',
+    description: 'Quick tip · No login needed',
     href: 'https://ko-fi.com/zapdoskit1',
     icon: 'kofi',
   },
