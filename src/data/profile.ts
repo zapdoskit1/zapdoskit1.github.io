@@ -1,7 +1,7 @@
 export interface SocialLink {
   label: string;
   href: string;
-  icon: 'github' | 'linkedin' | 'discord';
+  icon: 'github' | 'linkedin' | 'discord' | 'kofi';
 }
 
 export interface ExperienceItem {
@@ -41,6 +41,11 @@ export const SOCIAL_LINKS: readonly SocialLink[] = [
     label: 'Discord',
     href: 'https://discord.com/users/gl_ass',
     icon: 'discord',
+  },
+  {
+    label: 'Support on Ko-fi',
+    href: 'https://ko-fi.com/zapdoskit1',
+    icon: 'kofi',
   },
 ];
 
