@@ -96,7 +96,7 @@ export const EXPERIENCES: readonly ExperienceItem[] = [
 
 export const EDUCATION: readonly EducationItem[] = [
   {
-    institution: 'Hong Kong Metropolitan University (HKMU, formerly HKOU)',
+    institution: 'Hong Kong Metropolitan University (HKMU, formerly OUHK)',
     degree: 'Bachelor of Computing in Internet Technology',
     honours: 'First Class Honours',
   },
