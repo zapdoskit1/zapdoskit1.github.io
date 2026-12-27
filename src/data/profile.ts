@@ -66,10 +66,20 @@ export const SUPPORT_LINKS: readonly SupportLink[] = [
   },
 ];
 
-export const CORE_TECH_STACK: readonly string[] = [
-  'Java',
-  'Spring',
-  'Relational Database',
+export interface TechStackGroup {
+  title: string;
+  items: readonly string[];
+}
+
+export const TECH_STACK_GROUPS: readonly TechStackGroup[] = [
+  {
+    title: 'Core Backend',
+    items: ['Java', 'Spring Boot', 'Tomcat / TomEE'],
+  },
+  {
+    title: 'Data & Messaging',
+    items: ['Oracle DB', 'MySQL', 'ActiveMQ', 'RabbitMQ'],
+  },
 ];
 
 export const SITE_CREDIT =
