@@ -1,7 +1,12 @@
-import { CORE_TECH_STACK } from '../data/profile';
+import { TECH_STACK_GROUPS, type TechStackGroup } from '../data/profile';
+
+const ACCENT_STYLES: Record<TechStackGroup['accent'], string> = {
+  sky: 'border-sky-500/30 bg-sky-500/10 text-sky-300',
+  emerald: 'border-emerald-500/30 bg-emerald-500/10 text-emerald-300',
+};
 
 /**
- * Displays primary backend engineering technologies.
+ * Displays grouped backend engineering technologies.
  */
 export function TechStackSection() {
   return (
@@ -16,20 +21,27 @@ export function TechStackSection() {
         Tech Stack
       </h2>
 
-      <div className="mt-4">
-        <h3 className="text-xs font-semibold tracking-wider text-slate-400 uppercase">
-          Core Engineering
-        </h3>
-        <ul className="mt-2.5 flex flex-wrap gap-2">
-          {CORE_TECH_STACK.map((item) => (
-            <li
-              key={item}
-              className="rounded-lg border border-sky-500/30 bg-sky-500/10 px-3 py-1.5 text-sm font-medium text-sky-300"
-            >
-              {item}
-            </li>
-          ))}
-        </ul>
+      <div className="mt-4 grid gap-4 sm:grid-cols-2">
+        {TECH_STACK_GROUPS.map((group) => (
+          <div
+            key={group.title}
+            className="rounded-xl border border-slate-800/80 bg-slate-950/50 p-4"
+          >
+            <h3 className="text-xs font-semibold tracking-wider text-slate-400 uppercase">
+              {group.title}
+            </h3>
+            <ul className="mt-3 flex flex-wrap gap-2">
+              {group.items.map((item) => (
+                <li
+                  key={item}
+                  className={`rounded-lg border px-3 py-1.5 text-sm font-medium ${ACCENT_STYLES[group.accent]}`}
+                >
+                  {item}
+                </li>
+              ))}
+            </ul>
+          </div>
+        ))}
       </div>
     </section>
   );
