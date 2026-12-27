@@ -1,7 +1,6 @@
 import { useState, type FormEvent } from 'react';
 import {
   CONTACT_PAGE,
-  PROFILE,
   SOCIAL_LINKS,
   SUPPORT_LINKS,
 } from '../data/profile';
@@ -82,10 +81,6 @@ export function ContactPage() {
         </h1>
         <p className="mt-2 max-w-2xl text-sm leading-relaxed text-slate-300 sm:text-base">
           {CONTACT_PAGE.subheading}
-        </p>
-        <p className="mt-2 text-xs font-medium text-slate-400 sm:text-sm">
-          {PROFILE.location} ({CONTACT_PAGE.timezone}) &middot;{' '}
-          {PROFILE.languages}
         </p>
       </section>
 
