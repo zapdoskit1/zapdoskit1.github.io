@@ -85,6 +85,15 @@ export const TECH_STACK_GROUPS: readonly TechStackGroup[] = [
 export const SITE_CREDIT =
   'Built this site with Antigravity & Gemini 4 Hydrogen';
 
+export const CONTACT_PAGE = {
+  heading: 'Get in Touch',
+  subheading:
+    'Have a question, project idea, or just want to say hi? Send a message below or reach out on one of the channels.',
+  timezone: 'UTC+8',
+  formEndpoint: 'https://api.web3forms.com/submit',
+  web3FormsAccessKey: 'b5892853-2029-4ae5-98a0-f6f72bbea705',
+} as const;
+
 export const EXPERIENCES: readonly ExperienceItem[] = [
   {
     company: 'Octopus',
