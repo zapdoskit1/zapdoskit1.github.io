@@ -69,19 +69,16 @@ export const SUPPORT_LINKS: readonly SupportLink[] = [
 export interface TechStackGroup {
   title: string;
   items: readonly string[];
-  accent: 'sky' | 'emerald';
 }
 
 export const TECH_STACK_GROUPS: readonly TechStackGroup[] = [
   {
     title: 'Core Backend',
     items: ['Java', 'Spring Boot', 'Tomcat / TomEE'],
-    accent: 'sky',
   },
   {
     title: 'Data & Messaging',
     items: ['Oracle DB', 'MySQL', 'ActiveMQ', 'RabbitMQ'],
-    accent: 'emerald',
   },
 ];
 

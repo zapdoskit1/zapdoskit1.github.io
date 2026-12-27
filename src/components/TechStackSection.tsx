@@ -1,9 +1,4 @@
-import { TECH_STACK_GROUPS, type TechStackGroup } from '../data/profile';
-
-const ACCENT_STYLES: Record<TechStackGroup['accent'], string> = {
-  sky: 'border-sky-500/30 bg-sky-500/10 text-sky-300',
-  emerald: 'border-emerald-500/30 bg-emerald-500/10 text-emerald-300',
-};
+import { TECH_STACK_GROUPS } from '../data/profile';
 
 /**
  * Displays grouped backend engineering technologies.
@@ -21,7 +16,7 @@ export function TechStackSection() {
         Tech Stack
       </h2>
 
-      <div className="mt-4 grid gap-4 sm:grid-cols-2">
+      <div className="mt-4 space-y-4">
         {TECH_STACK_GROUPS.map((group) => (
           <div
             key={group.title}
@@ -30,11 +25,11 @@ export function TechStackSection() {
             <h3 className="text-xs font-semibold tracking-wider text-slate-400 uppercase">
               {group.title}
             </h3>
-            <ul className="mt-3 flex flex-wrap gap-2">
+            <ul className="mt-2.5 flex flex-wrap gap-2">
               {group.items.map((item) => (
                 <li
                   key={item}
-                  className={`rounded-lg border px-3 py-1.5 text-sm font-medium ${ACCENT_STYLES[group.accent]}`}
+                  className="rounded-lg border border-sky-500/30 bg-sky-500/10 px-3 py-1.5 text-sm font-medium text-sky-300"
                 >
                   {item}
                 </li>
