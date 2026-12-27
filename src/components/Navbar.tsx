@@ -28,9 +28,9 @@ export function Navbar({ currentPage, onNavigate }: NavbarProps) {
             e.preventDefault();
             onNavigate('home');
           }}
-          className="font-mono text-sm font-semibold text-sky-400 transition-colors hover:text-sky-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-400 sm:text-base"
+          className="text-sm font-semibold tracking-tight text-white transition-colors hover:text-sky-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-400 sm:text-base"
         >
-          {PROFILE.handle}
+          {PROFILE.name}
         </a>
 
         <div className="flex items-center gap-1.5 sm:gap-2">
