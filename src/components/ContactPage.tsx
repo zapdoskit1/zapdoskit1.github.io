@@ -4,6 +4,7 @@ import {
   SOCIAL_LINKS,
   SUPPORT_LINKS,
 } from '../data/profile';
+import { SocialIcon, SupportIcon } from './BrandIcons';
 
 type SubmitStatus = 'idle' | 'submitting' | 'success' | 'error';
 
@@ -234,7 +235,10 @@ export function ContactPage() {
                     rel="noopener noreferrer"
                     className="flex items-center justify-between rounded-xl border border-slate-800/80 bg-slate-950/50 px-4 py-3 text-sm font-medium text-slate-200 transition-colors hover:border-sky-500/50 hover:text-sky-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-400"
                   >
-                    <span>{link.label}</span>
+                    <span className="inline-flex items-center gap-2.5">
+                      <SocialIcon icon={link.icon} />
+                      <span>{link.label}</span>
+                    </span>
                     <span aria-hidden="true" className="text-slate-500">
                       &rarr;
                     </span>
@@ -255,13 +259,18 @@ export function ContactPage() {
                     href={link.href}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="flex flex-col rounded-xl border border-slate-800/80 bg-slate-950/50 px-4 py-3 transition-colors hover:border-sky-500/50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-400"
+                    className="flex items-start gap-3 rounded-xl border border-slate-800/80 bg-slate-950/50 px-4 py-3 transition-colors hover:border-sky-500/50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-400"
                   >
-                    <span className="text-sm font-medium text-slate-200">
-                      {link.label}
+                    <span className="mt-0.5">
+                      <SupportIcon icon={link.icon} />
                     </span>
-                    <span className="text-xs text-slate-400">
-                      {link.description}
+                    <span className="flex flex-col">
+                      <span className="text-sm font-medium text-slate-200">
+                        {link.label}
+                      </span>
+                      <span className="text-xs text-slate-400">
+                        {link.description}
+                      </span>
                     </span>
                   </a>
                 </li>
