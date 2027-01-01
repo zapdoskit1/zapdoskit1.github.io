@@ -1,12 +1,14 @@
 import { useEffect, useRef, useState } from 'react';
-import { SUPPORT_LINKS } from '../data/profile';
-import { HeartIcon, SupportIcon } from './BrandIcons';
+import { HK_SUPPORT, SUPPORT_LINKS } from '../data/profile';
+import { HeartIcon, HkLocalIcon, SupportIcon } from './BrandIcons';
+import { HkSupportModal } from './HkSupportModal';
 
 /**
  * Dropdown button consolidating sponsorship and tipping links (GitHub Sponsors & Ko-fi).
  */
 export function SupportDropdown() {
   const [isOpen, setIsOpen] = useState(false);
+  const [isHkModalOpen, setIsHkModalOpen] = useState(false);
   const containerRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
@@ -89,8 +91,35 @@ export function SupportDropdown() {
               </span>
             </a>
           ))}
+
+          <button
+            type="button"
+            role="menuitem"
+            onClick={() => {
+              setIsOpen(false);
+              setIsHkModalOpen(true);
+            }}
+            className="flex w-full cursor-pointer items-start gap-3 rounded-lg px-3 py-2.5 text-left transition-colors hover:bg-slate-800/90 focus-visible:bg-slate-800/90 focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-sky-400"
+          >
+            <span className="mt-0.5">
+              <HkLocalIcon />
+            </span>
+            <span className="flex flex-col">
+              <span className="text-sm font-medium text-slate-100">
+                {HK_SUPPORT.title}
+              </span>
+              <span className="text-xs text-slate-400">
+                {HK_SUPPORT.subtitle}
+              </span>
+            </span>
+          </button>
         </div>
       )}
+
+      <HkSupportModal
+        isOpen={isHkModalOpen}
+        onClose={() => setIsHkModalOpen(false)}
+      />
     </div>
   );
 }
