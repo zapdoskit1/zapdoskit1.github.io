@@ -1,0 +1,513 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 190" width="880" height="190" role="img" aria-label="Animated ASCII Party Parrot parade banner">
+  <defs>
+    <pattern id="dot-grid" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#38bdf8" fill-opacity="0.16" />
+    </pattern>
+    <linearGradient id="bottom-fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0f172a" stop-opacity="0" />
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.9" />
+    </linearGradient>
+    <clipPath id="banner-clip">
+      <rect width="880" height="190" rx="16" ry="16" />
+    </clipPath>
+  </defs>
+
+  <style>
+    text {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+      font-size: 7.5px;
+      font-weight: 700;
+      white-space: pre;
+    }
+    .parrot {
+      animation: parade 11s linear infinite;
+    }
+    @keyframes parade {
+      0% { transform: translateX(-250px); }
+      100% { transform: translateX(900px); }
+    }
+    .frame {
+      opacity: 0;
+      animation: frame-cycle 0.75s steps(1, end) infinite;
+    }
+    .f0 { animation-delay: 0.000s; }
+    .f1 { animation-delay: 0.075s; }
+    .f2 { animation-delay: 0.150s; }
+    .f3 { animation-delay: 0.225s; }
+    .f4 { animation-delay: 0.300s; }
+    .f5 { animation-delay: 0.375s; }
+    .f6 { animation-delay: 0.450s; }
+    .f7 { animation-delay: 0.525s; }
+    .f8 { animation-delay: 0.600s; }
+    .f9 { animation-delay: 0.675s; }
+    @keyframes frame-cycle {
+      0%   { opacity: 1; }
+      10%  { opacity: 0; }
+      100% { opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .parrot {
+        animation: none;
+        transform: translateX(325px);
+      }
+      .frame {
+        animation: none;
+        opacity: 0;
+      }
+      .f0 {
+        opacity: 1;
+      }
+    }
+  </style>
+
+  <g clip-path="url(#banner-clip)">
+    <rect width="880" height="190" fill="#020617" />
+    <rect width="880" height="190" fill="url(#dot-grid)" />
+    <g class="parrot p1" style="animation-delay: 0s;">
+      <g class="frame f0" fill="#fb7185">
+        <text x="0" y="28" xml:space="preserve">
+        <tspan x="0" dy="0">                         .cccc;;cc;';c.           </tspan>
+        <tspan x="0" dy="8.5">                      .,:dkdc:;;:c:,:d:.          </tspan>
+        <tspan x="0" dy="8.5">                     .loc'.,cc::c:::,..;:.        </tspan>
+        <tspan x="0" dy="8.5">                   .cl;....;dkdccc::,...c;        </tspan>
+        <tspan x="0" dy="8.5">                  .c:,';:'..ckc',;::;....;c.      </tspan>
+        <tspan x="0" dy="8.5">                .c:'.,dkkoc:ok:;llllc,,c,';:.     </tspan>
+        <tspan x="0" dy="8.5">               .;c,';okkkkkkkk:;lllll,:kd;.;:,.   </tspan>
+        <tspan x="0" dy="8.5">               co..:kkkkkkkkkk:;llllc':kkc..oNc   </tspan>
+        <tspan x="0" dy="8.5">             .cl;.,oxkkkkkkkkkc,:cll;,okkc'.cO;   </tspan>
+        <tspan x="0" dy="8.5">             ;k:..ckkkkkkkkkkkl..,;,.;xkko:',l'   </tspan>
+        <tspan x="0" dy="8.5">            .,...';dkkkkkkkkkkd;.....ckkkl'.cO;   </tspan>
+        <tspan x="0" dy="8.5">         .,,:,.;oo:ckkkkkkkkkkkdoc;;cdkkkc..cd,   </tspan>
+        <tspan x="0" dy="8.5">      .cclo;,ccdkkl;llccdkkkkkkkkkkkkkkkd,.c;     </tspan>
+        <tspan x="0" dy="8.5">     .lol:;;okkkkkxooc::coodkkkkkkkkkkkko'.oc     </tspan>
+        <tspan x="0" dy="8.5">   .c:'..lkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkd,.oc     </tspan>
+        <tspan x="0" dy="8.5">  .lo;,:cdkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkd,.c;     </tspan>
+        <tspan x="0" dy="8.5">,dx:..;lllllllllllllllllllllllllllllllllc'...     </tspan>
+        <tspan x="0" dy="8.5">cNO;........................................      </tspan>
+        </text>
+      </g>
+      <g class="frame f1" fill="#fb923c">
+        <text x="0" y="28" xml:space="preserve">
+        <tspan x="0" dy="0">                .ckx;'........':c.                </tspan>
+        <tspan x="0" dy="8.5">             .,:c:::::oxxocoo::::,',.             </tspan>
+        <tspan x="0" dy="8.5">            .odc'..:lkkoolllllo;..;d,             </tspan>
+        <tspan x="0" dy="8.5">            ;c..:o:..;:..',;'.......;.            </tspan>
+        <tspan x="0" dy="8.5">           ,c..:0Xx::o:.,cllc:,'::,.,c.           </tspan>
+        <tspan x="0" dy="8.5">           ;c;lkXKXXXXl.;lllll;lKXOo;':c.         </tspan>
+        <tspan x="0" dy="8.5">         ,dc.oXXXXXXXXl.,lllll;lXXXXx,c0:         </tspan>
+        <tspan x="0" dy="8.5">         ;Oc.oXXXXXXXXo.':ll:;'oXXXXO;,l'         </tspan>
+        <tspan x="0" dy="8.5">         'l;;kXXXXXXXXd'.'::'..dXXXXO;,l'         </tspan>
+        <tspan x="0" dy="8.5">         'l;:0XXXXXXXX0x:...,:o0XXXXx,:x,         </tspan>
+        <tspan x="0" dy="8.5">         'l;;kXXXXXXXXXKkol;oXXXXXXXO;oNc         </tspan>
+        <tspan x="0" dy="8.5">        ,c'..ckk0XXXXXXXXXX00XXXXXXX0:;o:.        </tspan>
+        <tspan x="0" dy="8.5">      .':;..:do::ooookXXXXXXXXXXXXXXXo..c;        </tspan>
+        <tspan x="0" dy="8.5">    .',',:co0XX0kkkxxOXXXXXXXXXXXXXXXOc..;l.      </tspan>
+        <tspan x="0" dy="8.5">  .:;'..oXXXXXXXXXXXXXXXXXXXXXXXXXXXXXko;';:.     </tspan>
+        <tspan x="0" dy="8.5">.ldc..:oOXKXXXXXXKXXKXXXXXXXXXXXXXXXXXXXo..oc     </tspan>
+        <tspan x="0" dy="8.5">:0o...:dxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxo,.:,     </tspan>
+        <tspan x="0" dy="8.5">cNo........................................;'     </tspan>
+        </text>
+      </g>
+      <g class="frame f2" fill="#fbbf24">
+        <text x="0" y="28" xml:space="preserve">
+        <tspan x="0" dy="0">            .cc;.  ...  .;c.                      </tspan>
+        <tspan x="0" dy="8.5">         .,,cc:cc:lxxxl:ccc:;,.                   </tspan>
+        <tspan x="0" dy="8.5">        .lo;...lKKklllookl..cO;                   </tspan>
+        <tspan x="0" dy="8.5">      .cl;.,:'.okl;..''.;,..';:.                  </tspan>
+        <tspan x="0" dy="8.5">     .:o;;dkd,.ll..,cc::,..,'.;:,.                </tspan>
+        <tspan x="0" dy="8.5">     co..lKKKkokl.':lloo;''ol..;dl.               </tspan>
+        <tspan x="0" dy="8.5">   .,c;.,xKKKKKKo.':llll;.'oOxl,.cl,.             </tspan>
+        <tspan x="0" dy="8.5">   cNo..lKKKKKKKo'';llll;;okKKKl..oNc             </tspan>
+        <tspan x="0" dy="8.5">   cNo..lKKKKKKKko;':c:,'lKKKKKo'.oNc             </tspan>
+        <tspan x="0" dy="8.5">   cNo..lKKKKKKKKKl.....'dKKKKKxc,l0:             </tspan>
+        <tspan x="0" dy="8.5">   .c:'.lKKKKKKKKKk;....lKKKKKKo'.oNc             </tspan>
+        <tspan x="0" dy="8.5">     ,:.'oxOKKKKKKKOxxxxOKKKKKKxc,;ol:.           </tspan>
+        <tspan x="0" dy="8.5">     ;c..'':oookKKKKKKKKKKKKKKKKKk:.'clc.         </tspan>
+        <tspan x="0" dy="8.5">   ,xl'.,oxo;'';oxOKKKKKKKKKKKKKKKOxxl:::;,.      </tspan>
+        <tspan x="0" dy="8.5">  .dOc..lKKKkoooookKKKKKKKKKKKKKKKKKKKxl,;ol.     </tspan>
+        <tspan x="0" dy="8.5">  cx,';okKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKl..;lc.   </tspan>
+        <tspan x="0" dy="8.5">  co..:dddddddddddddddddddddddddddddddddl::',::.  </tspan>
+        <tspan x="0" dy="8.5">  co...........................................   </tspan>
+        </text>
+      </g>
+      <g class="frame f3" fill="#34d399">
+        <text x="0" y="28" xml:space="preserve">
+        <tspan x="0" dy="0">           .ccccccc.                              </tspan>
+        <tspan x="0" dy="8.5">      .,,,;cooolccoo;;,,.                         </tspan>
+        <tspan x="0" dy="8.5">     .dOx;..;lllll;..;xOd.                        </tspan>
+        <tspan x="0" dy="8.5">   .cdo;',loOXXXXXkll;';odc.                      </tspan>
+        <tspan x="0" dy="8.5">  ,ol:;c,':oko:cccccc,...ckl.                     </tspan>
+        <tspan x="0" dy="8.5">  ;c.;kXo..::..;c::'.......oc                     </tspan>
+        <tspan x="0" dy="8.5">,dc..oXX0kk0o.':lll;..cxxc.,ld,                   </tspan>
+        <tspan x="0" dy="8.5">kNo.'oXXXXXXo',:lll;..oXXOo;cOd.                  </tspan>
+        <tspan x="0" dy="8.5">KOc;oOXXXXXXo.':lol;..dXXXXl';xc                  </tspan>
+        <tspan x="0" dy="8.5">Ol,:k0XXXXXX0c.,clc'.:0XXXXx,.oc                  </tspan>
+        <tspan x="0" dy="8.5">KOc;dOXXXXXXXl..';'..lXXXXXo..oc                  </tspan>
+        <tspan x="0" dy="8.5">dNo..oXXXXXXXOx:..'lxOXXXXXk,.:; ..               </tspan>
+        <tspan x="0" dy="8.5">cNo..lXXXXXXXXXOolkXXXXXXXXXkl,..;:';.            </tspan>
+        <tspan x="0" dy="8.5">.,;'.,dkkkkk0XXXXXXXXXXXXXXXXXOxxl;,;,;l:.        </tspan>
+        <tspan x="0" dy="8.5">  ;c.;:''''':doOXXXXXXXXXXXXXXXXXXOdo;';clc.      </tspan>
+        <tspan x="0" dy="8.5">  ;c.lOdood:'''oXXXXXXXXXXXXXXXXXXXXXk,..;ol.     </tspan>
+        <tspan x="0" dy="8.5">  ';.:xxxxxocccoxxxxxxxxxxxxxxxxxxxxxxl::'.';;.   </tspan>
+        <tspan x="0" dy="8.5">  ';........................................;l'   </tspan>
+        </text>
+      </g>
+      <g class="frame f4" fill="#2dd4bf">
+        <text x="0" y="28" xml:space="preserve">
+        <tspan x="0" dy="0">                                                  </tspan>
+        <tspan x="0" dy="8.5">        .;:;;,.,;;::,.                            </tspan>
+        <tspan x="0" dy="8.5">     .;':;........'co:.                           </tspan>
+        <tspan x="0" dy="8.5">   .clc;'':cllllc::,.':c.                         </tspan>
+        <tspan x="0" dy="8.5">  .lo;;o:coxdllllllc;''::,,.                      </tspan>
+        <tspan x="0" dy="8.5">.c:'.,cl,.'l:',,;;'......cO;                      </tspan>
+        <tspan x="0" dy="8.5">do;';oxoc;:l;;llllc'.';;'.,;.                     </tspan>
+        <tspan x="0" dy="8.5">c..ckkkkkkkd,;llllc'.:kkd;.':c.                   </tspan>
+        <tspan x="0" dy="8.5">'.,okkkkkkkkc;lllll,.:kkkdl,cO;                   </tspan>
+        <tspan x="0" dy="8.5">..;xkkkkkkkkc,ccll:,;okkkkk:,co,                  </tspan>
+        <tspan x="0" dy="8.5">..,dkkkkkkkkc..,;,'ckkkkkkkc;ll.                  </tspan>
+        <tspan x="0" dy="8.5">..'okkkkkkkko,....'okkkkkkkc,:c.                  </tspan>
+        <tspan x="0" dy="8.5">c..ckkkkkkkkkdl;,:okkkkkkkkd,.',';.               </tspan>
+        <tspan x="0" dy="8.5">d..':lxkkkkkkkkxxkkkkkkkkkkkdoc;,;'..'.,.         </tspan>
+        <tspan x="0" dy="8.5">o...'';llllldkkkkkkkkkkkkkkkkkkdll;..'cdo.        </tspan>
+        <tspan x="0" dy="8.5">o..,l;'''''';dkkkkkkkkkkkkkkkkkkkkdlc,..;lc.      </tspan>
+        <tspan x="0" dy="8.5">o..;lc;;;;;;,,;clllllllllllllllllllllc'..,:c.     </tspan>
+        <tspan x="0" dy="8.5">o..........................................;'     </tspan>
+        </text>
+      </g>
+      <g class="frame f5" fill="#22d3ee">
+        <text x="0" y="28" xml:space="preserve">
+        <tspan x="0" dy="0">                                                  </tspan>
+        <tspan x="0" dy="8.5">           .,,,,,,,,,.                            </tspan>
+        <tspan x="0" dy="8.5">         .ckKxodooxOOdcc.                         </tspan>
+        <tspan x="0" dy="8.5">      .cclooc'....';;cool.                        </tspan>
+        <tspan x="0" dy="8.5">     .loc;;;;clllllc;;;;;:;,.                     </tspan>
+        <tspan x="0" dy="8.5">   .c:'.,okd;;cdo:::::cl,..oc                     </tspan>
+        <tspan x="0" dy="8.5">  .:o;';okkx;';;,';::;'....,:,.                   </tspan>
+        <tspan x="0" dy="8.5">  co..ckkkkkddkc,cclll;.,c:,:o:.                  </tspan>
+        <tspan x="0" dy="8.5">  co..ckkkkkkkk:,cllll;.:kkd,.':c.                </tspan>
+        <tspan x="0" dy="8.5">.,:;.,okkkkkkkk:,cclll;.ckkkdl;;o:.               </tspan>
+        <tspan x="0" dy="8.5">cNo..ckkkkkkkkko,.;loc,.ckkkkkc..oc               </tspan>
+        <tspan x="0" dy="8.5">,dd;.:kkkkkkkkkx;..;:,.'lkkkkko,.:,               </tspan>
+        <tspan x="0" dy="8.5">  ;:.ckkkkkkkkkkc.....;ldkkkkkk:.,'               </tspan>
+        <tspan x="0" dy="8.5">,dc..'okkkkkkkkkxoc;;cxkkkkkkkkc..,;,.            </tspan>
+        <tspan x="0" dy="8.5">kNo..':lllllldkkkkkkkkkkkkkkkkkdcc,.;l.           </tspan>
+        <tspan x="0" dy="8.5">KOc,c;''''''';lldkkkkkkkkkkkkkkkkkc..;lc.         </tspan>
+        <tspan x="0" dy="8.5">xx:':;;;;,.,,...,;;cllllllllllllllc;'.;od,        </tspan>
+        <tspan x="0" dy="8.5">cNo.....................................oc        </tspan>
+        </text>
+      </g>
+      <g class="frame f6" fill="#38bdf8">
+        <text x="0" y="28" xml:space="preserve">
+        <tspan x="0" dy="0">                                                  </tspan>
+        <tspan x="0" dy="8.5">                                                  </tspan>
+        <tspan x="0" dy="8.5">                   .ccccccc.                      </tspan>
+        <tspan x="0" dy="8.5">               .ccckNKOOOOkdcc.                   </tspan>
+        <tspan x="0" dy="8.5">            .;;cc:ccccccc:,:c::,,.                </tspan>
+        <tspan x="0" dy="8.5">         .c;:;.,cccllxOOOxlllc,;ol.               </tspan>
+        <tspan x="0" dy="8.5">        .lkc,coxo:;oOOxooooooo;..:,               </tspan>
+        <tspan x="0" dy="8.5">      .cdc.,dOOOc..cOd,.',,;'....':l.             </tspan>
+        <tspan x="0" dy="8.5">      cNx'.lOOOOxlldOc..;lll;.....cO;             </tspan>
+        <tspan x="0" dy="8.5">     ,do;,:dOOOOOOOOOl'':lll;..:d:''c,            </tspan>
+        <tspan x="0" dy="8.5">     co..lOOOOOOOOOOOl'':lll;.'lOd,.cd.           </tspan>
+        <tspan x="0" dy="8.5">     co.'dOOOOOOOOOOOo,.;llc,.,dOOc..dc           </tspan>
+        <tspan x="0" dy="8.5">     co..lOOOOOOOOOOOOc.';:,..cOOOl..oc           </tspan>
+        <tspan x="0" dy="8.5">   .,:;.'::lxOOOOOOOOOo:'...,:oOOOc.'dc           </tspan>
+        <tspan x="0" dy="8.5">   ;Oc..cl'':lldOOOOOOOOdcclxOOOOx,.cd.           </tspan>
+        <tspan x="0" dy="8.5">  .:;';lxl''''':lldOOOOOOOOOOOOOOc..oc            </tspan>
+        <tspan x="0" dy="8.5">,dl,.'cooc:::,....,::coooooooooooc'.c:            </tspan>
+        <tspan x="0" dy="8.5">cNo.................................oc            </tspan>
+        </text>
+      </g>
+      <g class="frame f7" fill="#818cf8">
+        <text x="0" y="28" xml:space="preserve">
+        <tspan x="0" dy="0">                                                  </tspan>
+        <tspan x="0" dy="8.5">                                                  </tspan>
+        <tspan x="0" dy="8.5">                                                  </tspan>
+        <tspan x="0" dy="8.5">                        .cccccccc.                </tspan>
+        <tspan x="0" dy="8.5">                  .,,,;;cc:cccccc:;;,.            </tspan>
+        <tspan x="0" dy="8.5">                .cdxo;..,::cccc::,..;l.           </tspan>
+        <tspan x="0" dy="8.5">               ,do:,,:c:coxxdllll:;,';:,.         </tspan>
+        <tspan x="0" dy="8.5">             .cl;.,oxxc'.,cc,.';;;'...oNc         </tspan>
+        <tspan x="0" dy="8.5">             ;Oc..cxxxc'.,c;..;lll;...cO;         </tspan>
+        <tspan x="0" dy="8.5">           .;;',:ldxxxdoldxc..;lll:'...'c,        </tspan>
+        <tspan x="0" dy="8.5">           ;c..cxxxxkxxkxxxc'.;lll:'','.cdc.      </tspan>
+        <tspan x="0" dy="8.5">         .c;.;odxxxxxxxxxxxd;.,cll;.,l:.'dNc      </tspan>
+        <tspan x="0" dy="8.5">        .:,''ccoxkxxkxxxxxxx:..,:;'.:xc..oNc      </tspan>
+        <tspan x="0" dy="8.5">      .lc,.'lc':dxxxkxxxxxxxol,...',lx:..dNc      </tspan>
+        <tspan x="0" dy="8.5">     .:,',coxoc;;ccccoxxxxxxxxo:::oxxo,.cdc.      </tspan>
+        <tspan x="0" dy="8.5">  .;':;.'oxxxxxc''''';cccoxxxxxxxxxxxc..oc        </tspan>
+        <tspan x="0" dy="8.5">,do:'..,:llllll:;;;;;;,..,;:lllllllll;..oc        </tspan>
+        <tspan x="0" dy="8.5">cNo.....................................oc        </tspan>
+        </text>
+      </g>
+      <g class="frame f8" fill="#a78bfa">
+        <text x="0" y="28" xml:space="preserve">
+        <tspan x="0" dy="0">                                                  </tspan>
+        <tspan x="0" dy="8.5">                                                  </tspan>
+        <tspan x="0" dy="8.5">                              .ccccc.             </tspan>
+        <tspan x="0" dy="8.5">                         .cc;'coooxkl;.           </tspan>
+        <tspan x="0" dy="8.5">                     .:c:::c:,,,,,;c;;,.'.        </tspan>
+        <tspan x="0" dy="8.5">                   .clc,',:,..:xxocc;'..c;        </tspan>
+        <tspan x="0" dy="8.5">                  .c:,';:ox:..:c,,,,,,...cd,      </tspan>
+        <tspan x="0" dy="8.5">                .c:'.,oxxxxl::l:.,loll;..;ol.     </tspan>
+        <tspan x="0" dy="8.5">                ;Oc..:xxxxxxxxx:.,llll,....oc     </tspan>
+        <tspan x="0" dy="8.5">             .,;,',:loxxxxxxxxx:.,llll;.,,.'ld,   </tspan>
+        <tspan x="0" dy="8.5">            .lo;..:xxxxxxxxxxxx:.'cllc,.:l:'cO;   </tspan>
+        <tspan x="0" dy="8.5">           .:;...'cxxxxxxxxxxxxoc;,::,..cdl;;l'   </tspan>
+        <tspan x="0" dy="8.5">         .cl;':,'';oxxxxxxdxxxxxx:....,cooc,cO;   </tspan>
+        <tspan x="0" dy="8.5">     .,,,::;,lxoc:,,:lxxxxxxxxxxxo:,,;lxxl;'oNc   </tspan>
+        <tspan x="0" dy="8.5">   .cdxo;':lxxxxxxc'';cccccoxxxxxxxxxxxxo,.;lc.   </tspan>
+        <tspan x="0" dy="8.5">  .loc'.'lxxxxxxxxocc;''''';ccoxxxxxxxxx:..oc     </tspan>
+        <tspan x="0" dy="8.5">olc,..',:cccccccccccc:;;;;;;;;:ccccccccc,.'c,     </tspan>
+        <tspan x="0" dy="8.5">Ol;......................................;l'      </tspan>
+        </text>
+      </g>
+      <g class="frame f9" fill="#e879f9">
+        <text x="0" y="28" xml:space="preserve">
+        <tspan x="0" dy="0">                                                  </tspan>
+        <tspan x="0" dy="8.5">                              ,ddoodd,            </tspan>
+        <tspan x="0" dy="8.5">                         .cc' ,ooccoo,'cc.        </tspan>
+        <tspan x="0" dy="8.5">                      .ccldo;...',,...;oxdc.      </tspan>
+        <tspan x="0" dy="8.5">                   .,,:cc;.,'..;lol;;,'..lkl.     </tspan>
+        <tspan x="0" dy="8.5">                  .dOc';:ccl;..;dl,.''.....oc     </tspan>
+        <tspan x="0" dy="8.5">                .,lc',cdddddlccld;.,;c::'..,cc:.  </tspan>
+        <tspan x="0" dy="8.5">                cNo..:ddddddddddd;':clll;,c,';xc  </tspan>
+        <tspan x="0" dy="8.5">               .lo;,clddddddddddd;':clll;:kc..;'  </tspan>
+        <tspan x="0" dy="8.5">             .,c;..:ddddddddddddd:';clll,;ll,..   </tspan>
+        <tspan x="0" dy="8.5">             ;Oc..';:ldddddddddddl,.,c:;';dd;..   </tspan>
+        <tspan x="0" dy="8.5">           .''',:c:,'cdddddddddddo:,''..'cdd;..   </tspan>
+        <tspan x="0" dy="8.5">         .cdc';lddd:';lddddddddddddd;.';lddl,..   </tspan>
+        <tspan x="0" dy="8.5">      .,;::;,cdddddol;;lllllodddddddlcldddd:.'l;  </tspan>
+        <tspan x="0" dy="8.5">     .dOc..,lddddddddlcc:;'';cclddddddddddd;;ll.  </tspan>
+        <tspan x="0" dy="8.5">   .coc,;::ldddddddddddddlcccc:ldddddddddl:,cO;   </tspan>
+        <tspan x="0" dy="8.5">,xl::,..,cccccccccccccccccccccccccccccccc:;':xx,  </tspan>
+        <tspan x="0" dy="8.5">cNd.........................................;lOc  </tspan>
+        </text>
+      </g>
+    </g>
+    <g class="parrot p2" style="animation-delay: -5.5s;">
+      <g class="frame f0" fill="#22d3ee">
+        <text x="0" y="28" xml:space="preserve">
+        <tspan x="0" dy="0">                                                  </tspan>
+        <tspan x="0" dy="8.5">           .,,,,,,,,,.                            </tspan>
+        <tspan x="0" dy="8.5">         .ckKxodooxOOdcc.                         </tspan>
+        <tspan x="0" dy="8.5">      .cclooc'....';;cool.                        </tspan>
+        <tspan x="0" dy="8.5">     .loc;;;;clllllc;;;;;:;,.                     </tspan>
+        <tspan x="0" dy="8.5">   .c:'.,okd;;cdo:::::cl,..oc                     </tspan>
+        <tspan x="0" dy="8.5">  .:o;';okkx;';;,';::;'....,:,.                   </tspan>
+        <tspan x="0" dy="8.5">  co..ckkkkkddkc,cclll;.,c:,:o:.                  </tspan>
+        <tspan x="0" dy="8.5">  co..ckkkkkkkk:,cllll;.:kkd,.':c.                </tspan>
+        <tspan x="0" dy="8.5">.,:;.,okkkkkkkk:,cclll;.ckkkdl;;o:.               </tspan>
+        <tspan x="0" dy="8.5">cNo..ckkkkkkkkko,.;loc,.ckkkkkc..oc               </tspan>
+        <tspan x="0" dy="8.5">,dd;.:kkkkkkkkkx;..;:,.'lkkkkko,.:,               </tspan>
+        <tspan x="0" dy="8.5">  ;:.ckkkkkkkkkkc.....;ldkkkkkk:.,'               </tspan>
+        <tspan x="0" dy="8.5">,dc..'okkkkkkkkkxoc;;cxkkkkkkkkc..,;,.            </tspan>
+        <tspan x="0" dy="8.5">kNo..':lllllldkkkkkkkkkkkkkkkkkdcc,.;l.           </tspan>
+        <tspan x="0" dy="8.5">KOc,c;''''''';lldkkkkkkkkkkkkkkkkkc..;lc.         </tspan>
+        <tspan x="0" dy="8.5">xx:':;;;;,.,,...,;;cllllllllllllllc;'.;od,        </tspan>
+        <tspan x="0" dy="8.5">cNo.....................................oc        </tspan>
+        </text>
+      </g>
+      <g class="frame f1" fill="#38bdf8">
+        <text x="0" y="28" xml:space="preserve">
+        <tspan x="0" dy="0">                                                  </tspan>
+        <tspan x="0" dy="8.5">                                                  </tspan>
+        <tspan x="0" dy="8.5">                   .ccccccc.                      </tspan>
+        <tspan x="0" dy="8.5">               .ccckNKOOOOkdcc.                   </tspan>
+        <tspan x="0" dy="8.5">            .;;cc:ccccccc:,:c::,,.                </tspan>
+        <tspan x="0" dy="8.5">         .c;:;.,cccllxOOOxlllc,;ol.               </tspan>
+        <tspan x="0" dy="8.5">        .lkc,coxo:;oOOxooooooo;..:,               </tspan>
+        <tspan x="0" dy="8.5">      .cdc.,dOOOc..cOd,.',,;'....':l.             </tspan>
+        <tspan x="0" dy="8.5">      cNx'.lOOOOxlldOc..;lll;.....cO;             </tspan>
+        <tspan x="0" dy="8.5">     ,do;,:dOOOOOOOOOl'':lll;..:d:''c,            </tspan>
+        <tspan x="0" dy="8.5">     co..lOOOOOOOOOOOl'':lll;.'lOd,.cd.           </tspan>
+        <tspan x="0" dy="8.5">     co.'dOOOOOOOOOOOo,.;llc,.,dOOc..dc           </tspan>
+        <tspan x="0" dy="8.5">     co..lOOOOOOOOOOOOc.';:,..cOOOl..oc           </tspan>
+        <tspan x="0" dy="8.5">   .,:;.'::lxOOOOOOOOOo:'...,:oOOOc.'dc           </tspan>
+        <tspan x="0" dy="8.5">   ;Oc..cl'':lldOOOOOOOOdcclxOOOOx,.cd.           </tspan>
+        <tspan x="0" dy="8.5">  .:;';lxl''''':lldOOOOOOOOOOOOOOc..oc            </tspan>
+        <tspan x="0" dy="8.5">,dl,.'cooc:::,....,::coooooooooooc'.c:            </tspan>
+        <tspan x="0" dy="8.5">cNo.................................oc            </tspan>
+        </text>
+      </g>
+      <g class="frame f2" fill="#818cf8">
+        <text x="0" y="28" xml:space="preserve">
+        <tspan x="0" dy="0">                                                  </tspan>
+        <tspan x="0" dy="8.5">                                                  </tspan>
+        <tspan x="0" dy="8.5">                                                  </tspan>
+        <tspan x="0" dy="8.5">                        .cccccccc.                </tspan>
+        <tspan x="0" dy="8.5">                  .,,,;;cc:cccccc:;;,.            </tspan>
+        <tspan x="0" dy="8.5">                .cdxo;..,::cccc::,..;l.           </tspan>
+        <tspan x="0" dy="8.5">               ,do:,,:c:coxxdllll:;,';:,.         </tspan>
+        <tspan x="0" dy="8.5">             .cl;.,oxxc'.,cc,.';;;'...oNc         </tspan>
+        <tspan x="0" dy="8.5">             ;Oc..cxxxc'.,c;..;lll;...cO;         </tspan>
+        <tspan x="0" dy="8.5">           .;;',:ldxxxdoldxc..;lll:'...'c,        </tspan>
+        <tspan x="0" dy="8.5">           ;c..cxxxxkxxkxxxc'.;lll:'','.cdc.      </tspan>
+        <tspan x="0" dy="8.5">         .c;.;odxxxxxxxxxxxd;.,cll;.,l:.'dNc      </tspan>
+        <tspan x="0" dy="8.5">        .:,''ccoxkxxkxxxxxxx:..,:;'.:xc..oNc      </tspan>
+        <tspan x="0" dy="8.5">      .lc,.'lc':dxxxkxxxxxxxol,...',lx:..dNc      </tspan>
+        <tspan x="0" dy="8.5">     .:,',coxoc;;ccccoxxxxxxxxo:::oxxo,.cdc.      </tspan>
+        <tspan x="0" dy="8.5">  .;':;.'oxxxxxc''''';cccoxxxxxxxxxxxc..oc        </tspan>
+        <tspan x="0" dy="8.5">,do:'..,:llllll:;;;;;;,..,;:lllllllll;..oc        </tspan>
+        <tspan x="0" dy="8.5">cNo.....................................oc        </tspan>
+        </text>
+      </g>
+      <g class="frame f3" fill="#a78bfa">
+        <text x="0" y="28" xml:space="preserve">
+        <tspan x="0" dy="0">                                                  </tspan>
+        <tspan x="0" dy="8.5">                                                  </tspan>
+        <tspan x="0" dy="8.5">                              .ccccc.             </tspan>
+        <tspan x="0" dy="8.5">                         .cc;'coooxkl;.           </tspan>
+        <tspan x="0" dy="8.5">                     .:c:::c:,,,,,;c;;,.'.        </tspan>
+        <tspan x="0" dy="8.5">                   .clc,',:,..:xxocc;'..c;        </tspan>
+        <tspan x="0" dy="8.5">                  .c:,';:ox:..:c,,,,,,...cd,      </tspan>
+        <tspan x="0" dy="8.5">                .c:'.,oxxxxl::l:.,loll;..;ol.     </tspan>
+        <tspan x="0" dy="8.5">                ;Oc..:xxxxxxxxx:.,llll,....oc     </tspan>
+        <tspan x="0" dy="8.5">             .,;,',:loxxxxxxxxx:.,llll;.,,.'ld,   </tspan>
+        <tspan x="0" dy="8.5">            .lo;..:xxxxxxxxxxxx:.'cllc,.:l:'cO;   </tspan>
+        <tspan x="0" dy="8.5">           .:;...'cxxxxxxxxxxxxoc;,::,..cdl;;l'   </tspan>
+        <tspan x="0" dy="8.5">         .cl;':,'';oxxxxxxdxxxxxx:....,cooc,cO;   </tspan>
+        <tspan x="0" dy="8.5">     .,,,::;,lxoc:,,:lxxxxxxxxxxxo:,,;lxxl;'oNc   </tspan>
+        <tspan x="0" dy="8.5">   .cdxo;':lxxxxxxc'';cccccoxxxxxxxxxxxxo,.;lc.   </tspan>
+        <tspan x="0" dy="8.5">  .loc'.'lxxxxxxxxocc;''''';ccoxxxxxxxxx:..oc     </tspan>
+        <tspan x="0" dy="8.5">olc,..',:cccccccccccc:;;;;;;;;:ccccccccc,.'c,     </tspan>
+        <tspan x="0" dy="8.5">Ol;......................................;l'      </tspan>
+        </text>
+      </g>
+      <g class="frame f4" fill="#e879f9">
+        <text x="0" y="28" xml:space="preserve">
+        <tspan x="0" dy="0">                                                  </tspan>
+        <tspan x="0" dy="8.5">                              ,ddoodd,            </tspan>
+        <tspan x="0" dy="8.5">                         .cc' ,ooccoo,'cc.        </tspan>
+        <tspan x="0" dy="8.5">                      .ccldo;...',,...;oxdc.      </tspan>
+        <tspan x="0" dy="8.5">                   .,,:cc;.,'..;lol;;,'..lkl.     </tspan>
+        <tspan x="0" dy="8.5">                  .dOc';:ccl;..;dl,.''.....oc     </tspan>
+        <tspan x="0" dy="8.5">                .,lc',cdddddlccld;.,;c::'..,cc:.  </tspan>
+        <tspan x="0" dy="8.5">                cNo..:ddddddddddd;':clll;,c,';xc  </tspan>
+        <tspan x="0" dy="8.5">               .lo;,clddddddddddd;':clll;:kc..;'  </tspan>
+        <tspan x="0" dy="8.5">             .,c;..:ddddddddddddd:';clll,;ll,..   </tspan>
+        <tspan x="0" dy="8.5">             ;Oc..';:ldddddddddddl,.,c:;';dd;..   </tspan>
+        <tspan x="0" dy="8.5">           .''',:c:,'cdddddddddddo:,''..'cdd;..   </tspan>
+        <tspan x="0" dy="8.5">         .cdc';lddd:';lddddddddddddd;.';lddl,..   </tspan>
+        <tspan x="0" dy="8.5">      .,;::;,cdddddol;;lllllodddddddlcldddd:.'l;  </tspan>
+        <tspan x="0" dy="8.5">     .dOc..,lddddddddlcc:;'';cclddddddddddd;;ll.  </tspan>
+        <tspan x="0" dy="8.5">   .coc,;::ldddddddddddddlcccc:ldddddddddl:,cO;   </tspan>
+        <tspan x="0" dy="8.5">,xl::,..,cccccccccccccccccccccccccccccccc:;':xx,  </tspan>
+        <tspan x="0" dy="8.5">cNd.........................................;lOc  </tspan>
+        </text>
+      </g>
+      <g class="frame f5" fill="#fb7185">
+        <text x="0" y="28" xml:space="preserve">
+        <tspan x="0" dy="0">                         .cccc;;cc;';c.           </tspan>
+        <tspan x="0" dy="8.5">                      .,:dkdc:;;:c:,:d:.          </tspan>
+        <tspan x="0" dy="8.5">                     .loc'.,cc::c:::,..;:.        </tspan>
+        <tspan x="0" dy="8.5">                   .cl;....;dkdccc::,...c;        </tspan>
+        <tspan x="0" dy="8.5">                  .c:,';:'..ckc',;::;....;c.      </tspan>
+        <tspan x="0" dy="8.5">                .c:'.,dkkoc:ok:;llllc,,c,';:.     </tspan>
+        <tspan x="0" dy="8.5">               .;c,';okkkkkkkk:;lllll,:kd;.;:,.   </tspan>
+        <tspan x="0" dy="8.5">               co..:kkkkkkkkkk:;llllc':kkc..oNc   </tspan>
+        <tspan x="0" dy="8.5">             .cl;.,oxkkkkkkkkkc,:cll;,okkc'.cO;   </tspan>
+        <tspan x="0" dy="8.5">             ;k:..ckkkkkkkkkkkl..,;,.;xkko:',l'   </tspan>
+        <tspan x="0" dy="8.5">            .,...';dkkkkkkkkkkd;.....ckkkl'.cO;   </tspan>
+        <tspan x="0" dy="8.5">         .,,:,.;oo:ckkkkkkkkkkkdoc;;cdkkkc..cd,   </tspan>
+        <tspan x="0" dy="8.5">      .cclo;,ccdkkl;llccdkkkkkkkkkkkkkkkd,.c;     </tspan>
+        <tspan x="0" dy="8.5">     .lol:;;okkkkkxooc::coodkkkkkkkkkkkko'.oc     </tspan>
+        <tspan x="0" dy="8.5">   .c:'..lkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkd,.oc     </tspan>
+        <tspan x="0" dy="8.5">  .lo;,:cdkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkd,.c;     </tspan>
+        <tspan x="0" dy="8.5">,dx:..;lllllllllllllllllllllllllllllllllc'...     </tspan>
+        <tspan x="0" dy="8.5">cNO;........................................      </tspan>
+        </text>
+      </g>
+      <g class="frame f6" fill="#fb923c">
+        <text x="0" y="28" xml:space="preserve">
+        <tspan x="0" dy="0">                .ckx;'........':c.                </tspan>
+        <tspan x="0" dy="8.5">             .,:c:::::oxxocoo::::,',.             </tspan>
+        <tspan x="0" dy="8.5">            .odc'..:lkkoolllllo;..;d,             </tspan>
+        <tspan x="0" dy="8.5">            ;c..:o:..;:..',;'.......;.            </tspan>
+        <tspan x="0" dy="8.5">           ,c..:0Xx::o:.,cllc:,'::,.,c.           </tspan>
+        <tspan x="0" dy="8.5">           ;c;lkXKXXXXl.;lllll;lKXOo;':c.         </tspan>
+        <tspan x="0" dy="8.5">         ,dc.oXXXXXXXXl.,lllll;lXXXXx,c0:         </tspan>
+        <tspan x="0" dy="8.5">         ;Oc.oXXXXXXXXo.':ll:;'oXXXXO;,l'         </tspan>
+        <tspan x="0" dy="8.5">         'l;;kXXXXXXXXd'.'::'..dXXXXO;,l'         </tspan>
+        <tspan x="0" dy="8.5">         'l;:0XXXXXXXX0x:...,:o0XXXXx,:x,         </tspan>
+        <tspan x="0" dy="8.5">         'l;;kXXXXXXXXXKkol;oXXXXXXXO;oNc         </tspan>
+        <tspan x="0" dy="8.5">        ,c'..ckk0XXXXXXXXXX00XXXXXXX0:;o:.        </tspan>
+        <tspan x="0" dy="8.5">      .':;..:do::ooookXXXXXXXXXXXXXXXo..c;        </tspan>
+        <tspan x="0" dy="8.5">    .',',:co0XX0kkkxxOXXXXXXXXXXXXXXXOc..;l.      </tspan>
+        <tspan x="0" dy="8.5">  .:;'..oXXXXXXXXXXXXXXXXXXXXXXXXXXXXXko;';:.     </tspan>
+        <tspan x="0" dy="8.5">.ldc..:oOXKXXXXXXKXXKXXXXXXXXXXXXXXXXXXXo..oc     </tspan>
+        <tspan x="0" dy="8.5">:0o...:dxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxo,.:,     </tspan>
+        <tspan x="0" dy="8.5">cNo........................................;'     </tspan>
+        </text>
+      </g>
+      <g class="frame f7" fill="#fbbf24">
+        <text x="0" y="28" xml:space="preserve">
+        <tspan x="0" dy="0">            .cc;.  ...  .;c.                      </tspan>
+        <tspan x="0" dy="8.5">         .,,cc:cc:lxxxl:ccc:;,.                   </tspan>
+        <tspan x="0" dy="8.5">        .lo;...lKKklllookl..cO;                   </tspan>
+        <tspan x="0" dy="8.5">      .cl;.,:'.okl;..''.;,..';:.                  </tspan>
+        <tspan x="0" dy="8.5">     .:o;;dkd,.ll..,cc::,..,'.;:,.                </tspan>
+        <tspan x="0" dy="8.5">     co..lKKKkokl.':lloo;''ol..;dl.               </tspan>
+        <tspan x="0" dy="8.5">   .,c;.,xKKKKKKo.':llll;.'oOxl,.cl,.             </tspan>
+        <tspan x="0" dy="8.5">   cNo..lKKKKKKKo'';llll;;okKKKl..oNc             </tspan>
+        <tspan x="0" dy="8.5">   cNo..lKKKKKKKko;':c:,'lKKKKKo'.oNc             </tspan>
+        <tspan x="0" dy="8.5">   cNo..lKKKKKKKKKl.....'dKKKKKxc,l0:             </tspan>
+        <tspan x="0" dy="8.5">   .c:'.lKKKKKKKKKk;....lKKKKKKo'.oNc             </tspan>
+        <tspan x="0" dy="8.5">     ,:.'oxOKKKKKKKOxxxxOKKKKKKxc,;ol:.           </tspan>
+        <tspan x="0" dy="8.5">     ;c..'':oookKKKKKKKKKKKKKKKKKk:.'clc.         </tspan>
+        <tspan x="0" dy="8.5">   ,xl'.,oxo;'';oxOKKKKKKKKKKKKKKKOxxl:::;,.      </tspan>
+        <tspan x="0" dy="8.5">  .dOc..lKKKkoooookKKKKKKKKKKKKKKKKKKKxl,;ol.     </tspan>
+        <tspan x="0" dy="8.5">  cx,';okKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKl..;lc.   </tspan>
+        <tspan x="0" dy="8.5">  co..:dddddddddddddddddddddddddddddddddl::',::.  </tspan>
+        <tspan x="0" dy="8.5">  co...........................................   </tspan>
+        </text>
+      </g>
+      <g class="frame f8" fill="#34d399">
+        <text x="0" y="28" xml:space="preserve">
+        <tspan x="0" dy="0">           .ccccccc.                              </tspan>
+        <tspan x="0" dy="8.5">      .,,,;cooolccoo;;,,.                         </tspan>
+        <tspan x="0" dy="8.5">     .dOx;..;lllll;..;xOd.                        </tspan>
+        <tspan x="0" dy="8.5">   .cdo;',loOXXXXXkll;';odc.                      </tspan>
+        <tspan x="0" dy="8.5">  ,ol:;c,':oko:cccccc,...ckl.                     </tspan>
+        <tspan x="0" dy="8.5">  ;c.;kXo..::..;c::'.......oc                     </tspan>
+        <tspan x="0" dy="8.5">,dc..oXX0kk0o.':lll;..cxxc.,ld,                   </tspan>
+        <tspan x="0" dy="8.5">kNo.'oXXXXXXo',:lll;..oXXOo;cOd.                  </tspan>
+        <tspan x="0" dy="8.5">KOc;oOXXXXXXo.':lol;..dXXXXl';xc                  </tspan>
+        <tspan x="0" dy="8.5">Ol,:k0XXXXXX0c.,clc'.:0XXXXx,.oc                  </tspan>
+        <tspan x="0" dy="8.5">KOc;dOXXXXXXXl..';'..lXXXXXo..oc                  </tspan>
+        <tspan x="0" dy="8.5">dNo..oXXXXXXXOx:..'lxOXXXXXk,.:; ..               </tspan>
+        <tspan x="0" dy="8.5">cNo..lXXXXXXXXXOolkXXXXXXXXXkl,..;:';.            </tspan>
+        <tspan x="0" dy="8.5">.,;'.,dkkkkk0XXXXXXXXXXXXXXXXXOxxl;,;,;l:.        </tspan>
+        <tspan x="0" dy="8.5">  ;c.;:''''':doOXXXXXXXXXXXXXXXXXXOdo;';clc.      </tspan>
+        <tspan x="0" dy="8.5">  ;c.lOdood:'''oXXXXXXXXXXXXXXXXXXXXXk,..;ol.     </tspan>
+        <tspan x="0" dy="8.5">  ';.:xxxxxocccoxxxxxxxxxxxxxxxxxxxxxxl::'.';;.   </tspan>
+        <tspan x="0" dy="8.5">  ';........................................;l'   </tspan>
+        </text>
+      </g>
+      <g class="frame f9" fill="#2dd4bf">
+        <text x="0" y="28" xml:space="preserve">
+        <tspan x="0" dy="0">                                                  </tspan>
+        <tspan x="0" dy="8.5">        .;:;;,.,;;::,.                            </tspan>
+        <tspan x="0" dy="8.5">     .;':;........'co:.                           </tspan>
+        <tspan x="0" dy="8.5">   .clc;'':cllllc::,.':c.                         </tspan>
+        <tspan x="0" dy="8.5">  .lo;;o:coxdllllllc;''::,,.                      </tspan>
+        <tspan x="0" dy="8.5">.c:'.,cl,.'l:',,;;'......cO;                      </tspan>
+        <tspan x="0" dy="8.5">do;';oxoc;:l;;llllc'.';;'.,;.                     </tspan>
+        <tspan x="0" dy="8.5">c..ckkkkkkkd,;llllc'.:kkd;.':c.                   </tspan>
+        <tspan x="0" dy="8.5">'.,okkkkkkkkc;lllll,.:kkkdl,cO;                   </tspan>
+        <tspan x="0" dy="8.5">..;xkkkkkkkkc,ccll:,;okkkkk:,co,                  </tspan>
+        <tspan x="0" dy="8.5">..,dkkkkkkkkc..,;,'ckkkkkkkc;ll.                  </tspan>
+        <tspan x="0" dy="8.5">..'okkkkkkkko,....'okkkkkkkc,:c.                  </tspan>
+        <tspan x="0" dy="8.5">c..ckkkkkkkkkdl;,:okkkkkkkkd,.',';.               </tspan>
+        <tspan x="0" dy="8.5">d..':lxkkkkkkkkxxkkkkkkkkkkkdoc;,;'..'.,.         </tspan>
+        <tspan x="0" dy="8.5">o...'';llllldkkkkkkkkkkkkkkkkkkdll;..'cdo.        </tspan>
+        <tspan x="0" dy="8.5">o..,l;'''''';dkkkkkkkkkkkkkkkkkkkkdlc,..;lc.      </tspan>
+        <tspan x="0" dy="8.5">o..;lc;;;;;;,,;clllllllllllllllllllllc'..,:c.     </tspan>
+        <tspan x="0" dy="8.5">o..........................................;'     </tspan>
+        </text>
+      </g>
+    </g>
+    <rect x="0" y="150" width="880" height="40" fill="url(#bottom-fade)" />
+    <rect x="0.5" y="0.5" width="879" height="189" rx="15.5" ry="15.5" fill="none" stroke="#1e293b" />
+  </g>
+</svg>
