@@ -1,10 +1,12 @@
 import { useState, type FormEvent } from 'react';
 import {
   CONTACT_PAGE,
+  HK_SUPPORT,
   SOCIAL_LINKS,
   SUPPORT_LINKS,
 } from '../data/profile';
-import { SocialIcon, SupportIcon } from './BrandIcons';
+import { HkLocalIcon, SocialIcon, SupportIcon } from './BrandIcons';
+import { HkSupportModal } from './HkSupportModal';
 
 type SubmitStatus = 'idle' | 'submitting' | 'success' | 'error';
 
@@ -19,6 +21,7 @@ export function ContactPage() {
   const [botcheck, setBotcheck] = useState(false);
   const [status, setStatus] = useState<SubmitStatus>('idle');
   const [errorMessage, setErrorMessage] = useState('');
+  const [isHkModalOpen, setIsHkModalOpen] = useState(false);
 
   async function handleSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
@@ -275,10 +278,34 @@ export function ContactPage() {
                   </a>
                 </li>
               ))}
+              <li>
+                <button
+                  type="button"
+                  onClick={() => setIsHkModalOpen(true)}
+                  className="flex w-full cursor-pointer items-start gap-3 rounded-xl border border-slate-800/80 bg-slate-950/50 px-4 py-3 text-left transition-colors hover:border-sky-500/50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-400"
+                >
+                  <span className="mt-0.5">
+                    <HkLocalIcon />
+                  </span>
+                  <span className="flex flex-col">
+                    <span className="text-sm font-medium text-slate-200">
+                      {HK_SUPPORT.title}
+                    </span>
+                    <span className="text-xs text-slate-400">
+                      {HK_SUPPORT.subtitle}
+                    </span>
+                  </span>
+                </button>
+              </li>
             </ul>
           </div>
         </aside>
       </div>
+
+      <HkSupportModal
+        isOpen={isHkModalOpen}
+        onClose={() => setIsHkModalOpen(false)}
+      />
     </div>
   );
 }

@@ -66,6 +66,14 @@ export const SUPPORT_LINKS: readonly SupportLink[] = [
   },
 ];
 
+export const HK_SUPPORT = {
+  title: 'HK Local (FPS / PayMe)',
+  subtitle: '0% fee · Hong Kong only',
+  fpsId: '136947470',
+  paymeUrl: 'https://payme.hsbc/vincenttanghk',
+  paymeLabel: 'payme.hsbc/vincenttanghk',
+} as const;
+
 export interface TechStackGroup {
   title: string;
   items: readonly string[];
