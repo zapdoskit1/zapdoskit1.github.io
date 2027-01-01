@@ -1,3 +1,5 @@
+![Party Parrot Banner](docs/party-parrot-banner.svg)
+
 # zapdoskit1.github.io
 
 Personal portfolio site for **Vincent Tang** (`@zapdoskit1`), live at **[https://zapdoskit1.github.io/](https://zapdoskit1.github.io/)**.
