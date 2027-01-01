@@ -64,6 +64,28 @@ export function SocialIcon({ icon }: { icon: SocialLink['icon'] }) {
   );
 }
 
+export function HkLocalIcon({
+  className = 'h-4 w-4 shrink-0 text-emerald-400',
+}: {
+  className?: string;
+}) {
+  return (
+    <svg
+      aria-hidden="true"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth={2}
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      className={className}
+    >
+      <rect width="20" height="14" x="2" y="5" rx="2" />
+      <line x1="2" x2="22" y1="10" y2="10" />
+    </svg>
+  );
+}
+
 export function SupportIcon({ icon }: { icon: SupportLink['icon'] }) {
   if (icon === 'github-sponsors') {
     return <HeartIcon className="h-4 w-4 shrink-0 text-pink-400" />;
